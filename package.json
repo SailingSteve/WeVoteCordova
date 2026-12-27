@@ -13,6 +13,7 @@
   "author": "WeVote Cordova Team",
   "license": "MIT",
   "devDependencies": {
+    "@moodlehq/cordova-plugin-ionic-keyboard": "^2.2.0-moodle.4",
     "cordova-android": "^15.1.0",
     "cordova-ios": "^8.2.0",
     "cordova-plugin-add-swift-support": "^2.0.2",
@@ -27,9 +28,8 @@
     "cordova-plugin-file": "^8.1.3",
     "cordova-plugin-geolocation": "^5.0.0",
     "cordova-plugin-inappbrowser": "7.0.0",
-    "cordova-plugin-ionic-keyboard": "github:WeVote/cordova-plugin-ionic-keyboard",
     "cordova-plugin-nativestorage": "^2.3.2",
-    "cordova-plugin-screen-orientation": "^3.0.4",
+    "cordova-plugin-screen-orientation": "github:apache/cordova-plugin-screen-orientation#pull/142/head",
     "cordova-plugin-x-socialsharing": "^6.0.4"
   },
   "cordova": {
@@ -72,7 +72,7 @@
       },
       "cordova-plugin-add-swift-support": {},
       "cordova-plugin-contacts-x-2025": {},
-      "cordova-plugin-ionic-keyboard": {}
+      "@moodlehq/cordova-plugin-ionic-keyboard": {}
     }
   },
   "dependencies": {
