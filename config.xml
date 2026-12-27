@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <widget
-        android-versionCode="20800005"
+        android-versionCode="20800200"
         id="org.wevote.cordova"
         namespace="org.wevote.cordova"
-        ios-CFBundleVersion="2.8.0.5"
-        version="2.8.0"
+        ios-CFBundleVersion="2.8.2.2"
+        version="2.8.2"
         xmlns:android="http://schemas.android.com/apk/res/android">
         xmlns="http://www.w3.org/ns/widgets"
         xmlns:cdv="http://cordova.apache.org/ns/1.0"
@@ -69,7 +69,7 @@
         <preference name="AndroidGradlePluginVersion" value="8.9.2" />
         <preference name="GradlePluginGoogleServicesEnabled" value="true" />
         <preference name="GradlePluginGoogleServicesVersion" value="4.3.15" />
-        <preference name="GradleVersion" value="8.14.1" />
+        <preference name="GradleVersion" value="9.1.0" />
         <preference name="APG_VERSION" value="8.9.2" />
         <preference name="android-buildToolsVersion" value="36.0.0" />
         <preference name="defaultBuildToolsVersion" value="36.0.0" />
@@ -93,15 +93,16 @@
             <string>We Vote</string>
         </edit-config>
         <edit-config file="*-Info.plist" mode="merge" target="CFBundleVersion">
-            <string>2.8.0.5</string>
+            <string>2.8.2.1</string>
         </edit-config>
         <edit-config file="*-Info.plist" mode="merge" target="CFBundleShortVersionString">
-            <string>2.8.0</string>
+            <string>2.8.2</string>
         </edit-config>
         <edit-config file="*-Info.plist" mode="merge" target="LSApplicationCategoryType">
             <string>public.app-category.education</string>
         </edit-config>
-        <preference name="deployment-target" value="15.0" />
+        <preference name="deployment-target" value="15.0" />  <!-- IPHONEOS_DEPLOYMENT_TARGET -->
+        <preference name="pods_ios_min_version" value="15.0" />
         <allow-intent href="itms:*" />
         <allow-intent href="itms-apps:*" />
         <access origin="*" subdomains="true" />
@@ -140,7 +141,7 @@
         <preference name="SuppressesLongPressGesture" value="false" />
         <preference name="UseSwiftLanguageVersion" value="5" />
         <preference name="hostname" value="localhost" />
-        <preference name="orientation" value="portrait" />
+        <preference name="orientation" value="all" />
         <preference name="scheme" value="https" />
         <edit-config file="*-Info.plist" mode="add" target="ITSAppUsesNonExemptEncryption">
             <false/>
@@ -163,6 +164,9 @@
         <edit-config file="*-Info.plist" mode="merge" target="NSLocationWhenInUseUsageDescription">
             <string>This app needs location information to suggest close by places to vote (voting locations).</string>
         </edit-config>
+<!--        <config-file target="*-Info.plist" parent="UIRequiresFullScreen">-->
+<!--            <true/>-->
+<!--        </config-file>-->
         <edit-config target="NSLocationAlwaysAndWhenInUseUsageDescription" file="*-Info.plist" mode="merge">
             <string>Location information is being requested so that we can suggest "autocompleted" local addresses, so we show them the specific ballot for their voting precinct.</string>
         </edit-config>
